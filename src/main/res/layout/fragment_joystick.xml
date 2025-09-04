@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="?attr/colorSurface">
+
+    <!-- Sensitivity Control -->
+    <LinearLayout
+        android:id="@+id/sensitivityPanel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:orientation="vertical"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/sensitivityLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sensitivity: 50%"
+            android:textSize="16sp"
+            android:textColor="?attr/colorOnBackground"
+            android:layout_gravity="center_horizontal" />
+
+        <SeekBar
+            android:id="@+id/sensitivitySeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="50"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+
+    <!-- Joystick Area -->
+    <FrameLayout
+        android:id="@+id/joystickContainer"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_centerInParent="true"
+        android:background="@drawable/joystick_background">
+
+        <!-- Joystick Knob -->
+        <ImageView
+            android:id="@+id/joystickKnob"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/joystick_knob"
+            android:layout_gravity="center" />
+
+    </FrameLayout>
+
+    <!-- Action Buttons -->
+    <LinearLayout
+        android:id="@+id/actionButtons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="16dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnStop"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:text="⏹️ STOP"
+            android:textSize="14sp"
+            app:cornerRadius="30dp"
+            app:backgroundTint="@color/stop_button_color"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnHorn"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:text="📯 HORN"
+            android:textSize="14sp"
+            app:cornerRadius="30dp"
+            app:backgroundTint="@color/horn_button_color"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLight"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:layout_margin="4dp"
+            android:text="💡 LIGHT"
+            android:textSize="14sp"
+            app:cornerRadius="30dp"
+            app:backgroundTint="@color/light_button_color"
+            style="@style/Widget.MaterialComponents.Button" />
+
+    </LinearLayout>
+
+    <!-- Joystick Instructions -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/actionButtons"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp"
+        android:text="🎮 Drag the joystick to control movement"
+        android:textSize="14sp"
+        android:textColor="?attr/colorOnSurface"
+        android:textAlignment="center" />
+
+</RelativeLayout>

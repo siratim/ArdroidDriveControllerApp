@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="?attr/colorSurface">
+
+    <!-- Left Side - Left/Right Controls -->
+    <LinearLayout
+        android:id="@+id/leftControls"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLeft"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp"
+            android:text="⬅️"
+            android:textSize="24sp"
+            app:cornerRadius="50dp"
+            app:strokeWidth="2dp"
+            app:strokeColor="?attr/colorPrimary"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRight"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp"
+            android:text="➡️"
+            android:textSize="24sp"
+            app:cornerRadius="50dp"
+            app:strokeWidth="2dp"
+            app:strokeColor="?attr/colorPrimary"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+    </LinearLayout>
+
+    <!-- Center - Stop Button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnStop"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_centerInParent="true"
+        android:text="⏹️\nSTOP"
+        android:textSize="20sp"
+        android:textAlignment="center"
+        android:backgroundTint="@color/stop_button_color"
+        app:cornerRadius="60dp"
+        style="@style/Widget.MaterialComponents.Button" />
+
+    <!-- Right Side - Forward/Backward Controls -->
+    <LinearLayout
+        android:id="@+id/rightControls"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnForward"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp"
+            android:text="⬆️"
+            android:textSize="24sp"
+            app:cornerRadius="50dp"
+            app:strokeWidth="2dp"
+            app:strokeColor="?attr/colorPrimary"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBackward"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="8dp"
+            android:text="⬇️"
+            android:textSize="24sp"
+            app:cornerRadius="50dp"
+            app:strokeWidth="2dp"
+            app:strokeColor="?attr/colorPrimary"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+    </LinearLayout>
+
+    <!-- Bottom Action Buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="16dp"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnHorn"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            android:text="📯 HORN"
+            android:textSize="16sp"
+            app:cornerRadius="30dp"
+            app:backgroundTint="@color/horn_button_color"
+            style="@style/Widget.MaterialComponents.Button" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLight"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            android:text="💡 LIGHT"
+            android:textSize="16sp"
+            app:cornerRadius="30dp"
+            app:backgroundTint="@color/light_button_color"
+            style="@style/Widget.MaterialComponents.Button" />
+
+    </LinearLayout>
+
+</RelativeLayout>

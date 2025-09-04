@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_color">#2196F3</color>
+    <color name="primary_color_dark">#1976D2</color>
+    <color name="primary_color_light">#BBDEFB</color>
+    <color name="accent_color">#FF5722</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary_light">#212121</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_light">#757575</color>
+    <color name="text_secondary_dark">#AAAAAA</color>
+
+    <!-- Button Colors -->
+    <color name="stop_button_color">#F44336</color>
+    <color name="horn_button_color">#FF9800</color>
+    <color name="light_button_color">#FFEB3B</color>
+    <color name="forward_button_color">#4CAF50</color>
+    <color name="backward_button_color">#9C27B0</color>
+    <color name="left_button_color">#2196F3</color>
+    <color name="right_button_color">#009688</color>
+
+    <!-- Status Colors -->
+    <color name="connected_color">#4CAF50</color>
+    <color name="disconnected_color">#F44336</color>
+    <color name="connecting_color">#FF9800</color>
+
+    <!-- Joystick Colors -->
+    <color name="joystick_background">#E0E0E0</color>
+    <color name="joystick_knob">#2196F3</color>
+    <color name="joystick_active">#1976D2</color>
+
+    <!-- Gesture Colors -->
+    <color name="gesture_area_background">#F5F5F5</color>
+    <color name="gesture_active">#E3F2FD</color>
+
+    <!-- System Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Error and Warning Colors -->
+    <color name="error_color">#D32F2F</color>
+    <color name="warning_color">#F57C00</color>
+    <color name="success_color">#388E3C</color>
+</resources>

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>    <string name="app_name">Bluetooth Car Controller</string>
+
+    <!-- Navigation -->
+    <string name="nav_dpad">D-Pad</string>
+    <string name="nav_joystick">Joystick</string>
+    <string name="nav_gyroscope">Tilt</string>
+    <string name="nav_gesture">Gesture</string>
+    <string name="nav_voice">Voice</string>
+
+    <!-- Control Commands -->
+    <string name="cmd_forward">Forward</string>
+    <string name="cmd_backward">Backward</string>
+    <string name="cmd_left">Left</string>
+    <string name="cmd_right">Right</string>
+    <string name="cmd_stop">Stop</string>
+    <string name="cmd_horn">Horn</string>
+    <string name="cmd_light">Light</string>
+
+    <!-- Bluetooth -->
+    <string name="bluetooth_not_supported">Bluetooth not supported</string>
+    <string name="bluetooth_disabled">Bluetooth disabled</string>
+    <string name="bluetooth_enabled">Bluetooth enabled</string>
+    <string name="bluetooth_connecting">Connecting…</string>
+    <string name="bluetooth_connected">Connected</string>
+    <string name="bluetooth_disconnected">Disconnected</string>
+    <string name="bluetooth_error">Bluetooth error</string>
+
+    <!-- Device List -->
+    <string name="paired_devices">Paired Devices</string>
+    <string name="available_devices">Available Devices</string>
+    <string name="no_devices_found">No devices found</string>
+    <string name="scan_devices">Scan for Devices</string>
+    <string name="scanning">Scanning…</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="general_settings">General Settings</string>
+    <string name="control_settings">Control Settings</string>
+    <string name="command_mapping">Command Mapping</string>
+    <string name="appearance">Appearance</string>
+    <string name="about">About</string>
+
+    <!-- General Settings -->
+    <string name="default_control_mode">Default Control Mode</string>
+    <string name="continuous_stop_sending">Send Stop Continuously</string>
+    <string name="vibration_feedback">Vibration Feedback</string>
+    <string name="sound_feedback">Sound Feedback</string>
+
+    <!-- Control Settings -->
+    <string name="joystick_sensitivity">Joystick Sensitivity</string>
+    <string name="gyroscope_sensitivity">Gyroscope Sensitivity</string>
+    <string name="button_size">Button Size</string>
+
+    <!-- Command Mapping -->
+    <string name="forward_command">Forward Command</string>
+    <string name="backward_command">Backward Command</string>
+    <string name="left_command">Left Command</string>
+    <string name="right_command">Right Command</string>
+    <string name="stop_command">Stop Command</string>
+    <string name="horn_command">Horn Command</string>
+    <string name="light_command">Light Command</string>
+
+    <!-- Appearance -->
+    <string name="theme">Theme</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_auto">Auto</string>
+    <string name="button_visibility">Button Visibility</string>
+
+    <!-- Voice Control -->
+    <string name="voice_control">Voice Control</string>
+    <string name="start_listening">Start Listening</string>
+    <string name="stop_listening">Stop Listening</string>
+    <string name="listening">Listening…</string>
+    <string name="speech_recognized">Speech recognized</string>
+    <string name="no_speech_recognized">No speech recognized</string>
+    <string name="voice_not_available">Voice recognition not available</string>
+    <string name="microphone_permission_required">Microphone permission required</string>
+
+    <!-- Gesture Control -->
+    <string name="gesture_control">Gesture Control</string>
+    <string name="gesture_instructions">Swipe to control movement</string>
+    <string name="swipe_up_forward">Swipe up: Forward</string>
+    <string name="swipe_down_backward">Swipe down: Backward</string>
+    <string name="swipe_left_left">Swipe left: Turn left</string>
+    <string name="swipe_right_right">Swipe right: Turn right</string>
+    <string name="tap_stop">Tap: Stop</string>
+    <string name="long_press_horn">Long press: Horn</string>
+
+    <!-- Gyroscope Control -->
+    <string name="gyroscope_control">Gyroscope Control</string>
+    <string name="tilt_instructions">Tilt device to steer</string>
+    <string name="calibrate">Calibrate</string>
+    <string name="calibration_complete">Calibration complete</string>
+    <string name="gyroscope_not_available">Gyroscope not available</string>
+
+    <!-- Permissions -->
+    <string name="permission_bluetooth_title">Bluetooth Permission</string>
+    <string name="permission_bluetooth_message">This app needs Bluetooth permission to connect to your car controller.</string>
+    <string name="permission_location_title">Location Permission</string>
+    <string name="permission_location_message">Location permission is needed to discover Bluetooth devices.</string>
+    <string name="permission_microphone_title">Microphone Permission</string>
+    <string name="permission_microphone_message">Microphone permission is needed for voice control.</string>
+    <string name="permission_granted">Permission granted</string>
+    <string name="permission_denied">Permission denied</string>
+
+    <!-- Actions -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="retry">Retry</string>
+    <string name="enable">Enable</string>
+    <string name="disable">Disable</string>
+    <string name="reset">Reset</string>
+    <string name="save">Save</string>
+    <string name="export_action">Export</string> <!-- Renamed from "export" if it caused issues -->
+    <string name="action_import">Import</string> <!-- This one is valid -->
+
+    <!-- Messages -->
+    <string name="connection_lost">Connection lost</string>
+    <string name="reconnecting">Reconnecting…</string>
+    <string name="connection_failed">Connection failed</string>
+    <string name="device_not_found">Device not found</string>
+    <string name="invalid_command">Invalid command</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="settings_reset">Settings reset to defaults</string>
+
+    <!-- About -->
+    <string name="version">Version</string>
+    <string name="developer">Developer</string>
+    <string name="description">A comprehensive Bluetooth controller app for Arduino-based vehicles with multiple control modes including D-Pad, Joystick, Gyroscope, Gesture, and Voice control.</string>
+    <!-- The problematic <string name="import">Import</string> has been removed -->
+    <!-- You already have <string name="action_import">Import</string> -->
+</resources>

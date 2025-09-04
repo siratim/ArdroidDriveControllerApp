@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dpad"
+        android:icon="@drawable/ic_gamepad"
+        android:title="D-Pad" />
+
+    <item
+        android:id="@+id/nav_joystick"
+        android:icon="@drawable/ic_joystick"
+        android:title="Joystick" />
+
+    <item
+        android:id="@+id/nav_gyroscope"
+        android:icon="@drawable/ic_gyroscope"
+        android:title="Tilt" />
+
+    <item
+        android:id="@+id/nav_gesture"
+        android:icon="@drawable/ic_gesture"
+        android:title="Gesture" />
+
+    <item
+        android:id="@+id/nav_voice"
+        android:icon="@drawable/ic_mic"
+        android:title="Voice" />
+
+</menu>
